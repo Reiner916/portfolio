@@ -104,6 +104,13 @@ export function Projects() {
           <ProjectRow key={project.key} project={project} index={i} />
         ))}
       </div>
+
+      {/* Et d'autres projets : petit rappel que la liste n'est pas exhaustive */}
+      <div className="relative z-10 mt-24 flex flex-col items-center gap-4 text-center">
+        <span aria-hidden className="font-display text-4xl leading-none tracking-[0.3em] text-accent">···</span>
+        <p className="max-w-md text-fg/90">{t('projects.more')}</p>
+        <LinkButton href="https://github.com/Reiner916" label={t('projects.moreLink')} bubble={t('cursor.github')} />
+      </div>
     </section>
   )
 }

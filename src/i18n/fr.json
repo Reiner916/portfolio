@@ -21,20 +21,20 @@
     "hello": "Bonjour, je suis",
     "name": "Amir Chouchane",
     "role": "Alternance informatique · Support, réseau & développement web",
-    "status": "Formation en alternance niveau Bac+2 / Bac+3 · Disponible immédiatement",
+    "status": "Alternance avec ISCOD, 4 j / 1 j · Disponible immédiatement",
     "hintDown": "Fais défiler vers le bas pour entrer dans l'écran",
     "hintUp": "Ou remonte pour découvrir tout le bureau"
   },
   "about": {
     "eyebrow": "À propos",
     "title": "Bienvenue de l'autre côté de l'écran.",
-    "text": "Je m'appelle Amir. Passionné d'informatique, je me suis réorienté vers ce domaine après une première année de BTS commercial. Aujourd'hui, je cherche l'entreprise qui m'accueillera en alternance en informatique, en support, réseau ou développement web : la formation démarre dès la signature du contrat. Sur mon temps libre, je crée des sites en Next.js et React, et j'écris des scripts pour automatiser les tâches répétitives. J'aime tout autant le terrain : upgrader, installer, configurer et dépanner des postes. Et surtout, aider les autres, qu'il s'agisse d'utilisateurs ou de proches.",
+    "text": "Je m'appelle Amir. Passionné d'informatique, je me suis réorienté vers ce domaine après une première année de BTS commercial. Aujourd'hui, je cherche l'entreprise qui m'accueillera en alternance avec ISCOD, au rythme de 4 jours en entreprise et 1 jour de formation en ligne : en support et réseau (Bac+2) ou en développement (Bac+3), selon le poste. Sur mon temps libre, je crée des sites en React et Next.js, j'écris des scripts pour entretenir les postes Windows et j'ai conçu un bot Python qui joue en regardant l'écran. J'aime tout autant le terrain : upgrader, installer, configurer et dépanner des postes. Et surtout, aider les autres, qu'il s'agisse d'utilisateurs ou de proches.",
     "status": "Disponible pour une alternance",
     "training": {
       "label": "Formation",
-      "title": "Bac+2 / Bac+3",
-      "detail": "Formation en informatique en alternance",
-      "since": "Démarrage à la signature du contrat"
+      "title": "ISCOD · Bac+2 ou Bac+3",
+      "detail": "Technicien systèmes, réseaux et sécurité (Bac+2) ou Bachelor Développeur web & IA (Bac+3), selon le poste",
+      "since": "4 j en entreprise / 1 j en ligne · démarrage à la signature"
     },
     "mobility": {
       "label": "Mobilité",
@@ -56,7 +56,7 @@
     "groups": {
       "support": "Support & matériel",
       "dev": "Développement",
-      "learning": "Notions, approfondies en formation"
+      "learning": "Notions déjà vues, approfondies en formation"
     },
     "levels": [
       "Découverte",
@@ -67,7 +67,7 @@
     ],
     "project": "projet",
     "projects": "projets",
-    "learningTag": "En cours",
+    "learningTag": "Notions",
     "items": {
       "windows": {
         "name": "Postes Windows",
@@ -98,49 +98,69 @@
         "detail": "Les bases de l'intégration web et de l'interactivité."
       },
       "scripts": {
-        "name": "Scripts d'automatisation",
-        "detail": "Automatiser les tâches répétitives du quotidien."
+        "name": "Scripts Batch & PowerShell",
+        "detail": "Maintenance de postes : mise à jour du pilote NVIDIA, nettoyage, point de restauration."
       },
       "sql": {
         "name": "SQL & bases de données",
         "detail": "Requêtes simples et structure d'une base."
+      },
+      "m365admin": {
+        "name": "Administration M365 & SharePoint",
+        "detail": "Comptes, licences, sites et droits SharePoint : bases révisées, à pratiquer en entreprise."
+      },
+      "docs": {
+        "name": "Documentation & tutoriels",
+        "detail": "Fiches d'incident et procédures pas à pas, écrites pour des non-techniciens."
+      },
+      "python": {
+        "name": "Python",
+        "detail": "Un bot complet : vision par ordinateur, logique de décision, pilotage de Windows."
+      },
+      "vision": {
+        "name": "Vision par ordinateur",
+        "detail": "Détecteur YOLO11 entraîné sur mes propres captures, exporté en ONNX, avec OpenCV."
+      },
+      "git": {
+        "name": "Git & GitHub",
+        "detail": "Versionnement de tous mes projets, déploiement continu sur Vercel."
+      },
+      "aiDev": {
+        "name": "Développement assisté par IA",
+        "detail": "Claude Code au quotidien : je pilote, je relis et je comprends le code produit."
       }
     },
     "learning": {
-      "context": "Réseau, développement et support",
-      "tag": "En cours",
+      "context": "Vues en cours et en autoformation",
+      "tag": "Notions",
       "groups": [
         {
           "title": "Développement",
           "items": [
-            "PHP",
-            "Python",
-            "Java (programmation objet)",
-            "SQL et bases de données",
+            "PHP (formulaires GET / POST)",
+            "SQL et modélisation (MCD)",
             "HTML / CSS · JavaScript",
-            "Algorithmique"
+            "Python"
           ]
         },
         {
           "title": "Réseau et systèmes",
           "items": [
             "TCP/IP, adressage IP et sous-réseaux",
-            "DNS · DHCP",
-            "VPN",
-            "Wi-Fi · téléphonie IP",
-            "Linux",
-            "Supervision et dépannage d'une infrastructure réseau"
+            "Routage statique et dynamique (OSPF)",
+            "VLAN · Cisco Packet Tracer",
+            "Windows Server · Linux",
+            "Virtualisation"
           ]
         },
         {
           "title": "Support, services et sécurité",
           "items": [
-            "Gestion du parc informatique",
-            "Gestion des incidents et des demandes (tickets)",
-            "Cybersécurité : disponibilité, intégrité, confidentialité",
+            "Gestion de parc et tickets (GLPI)",
+            "Bonnes pratiques ITIL 4",
+            "Sauvegarde et restauration des données",
             "Protection des données (RGPD)",
-            "Sécurisation des postes et des comptes",
-            "Infogérance · travail en mode projet"
+            "Sécurisation des postes et des comptes"
           ]
         }
       ]
@@ -165,13 +185,14 @@
           "SEO : plan du site et images d'aperçu générées pour le partage"
         ]
       },
-      "cleaner": {
-        "title": "Automatisation de tâches du quotidien",
-        "summary": "J'écris des scripts pour automatiser les tâches répétitives du quotidien. Exemple : ce script Batch qui vide en un double-clic les fichiers temporaires de Windows, avec une confirmation avant de supprimer quoi que ce soit.",
+      "toolbox": {
+        "title": "Boîte à outils de maintenance Windows",
+        "summary": "Mes scripts pour entretenir un poste en un double-clic. Le plus complet met à jour le pilote NVIDIA : il compare la version installée à la dernière version publiée, télécharge, vérifie la signature numérique avant d'installer en silence, puis nettoie le système.",
         "points": [
-          "Nettoyage de 3 emplacements : %TEMP%, Windows\\Temp et Prefetch",
-          "Confirmation avant suppression, lancement en un double-clic",
-          "Et d'autres scripts du même type pour les tâches répétitives"
+          "Interroge le service officiel NVIDIA et n'installe que si une version plus récente existe",
+          "Vérifie la signature numérique NVIDIA : installation annulée si elle n'est pas valide",
+          "Relance automatique en administrateur, installation silencieuse, nettoyage en 8 étapes",
+          "Scripts compagnons : point de restauration avant intervention, remise en place des protections Windows (VBS, intégrité de la mémoire)"
         ]
       },
       "bot7ds": {
@@ -193,6 +214,16 @@
           "Ferme les récompenses… et recommence"
         ],
         "hud": "détection 0,1 s"
+      },
+      "portfolio": {
+        "title": "Ce portfolio",
+        "summary": "Conçu et développé de A à Z : une intro en 3D où l'on plonge dans l'écran d'un bureau modélisé en code, des animations au scroll, deux langues, et une version par poste visé (/dev et /reseau) à partir d'un seul code.",
+        "points": [
+          "Intro 3D modélisée en code avec React Three Fiber",
+          "Animations au scroll (GSAP, Lenis) et mode léger automatique sur les appareils modestes",
+          "Développé avec Claude Code : je pilote, je relis et j’ajuste",
+          "Déploiement continu sur Vercel à chaque push"
+        ]
       }
     },
     "mock": {
@@ -207,7 +238,9 @@
     },
     "shot": "Capture du site",
     "night": "Mode nuit",
-    "day": "Mode jour"
+    "day": "Mode jour",
+    "more": "Et d’autres projets : scripts, sites de test, outils perso… Tout n’est pas ici.",
+    "moreLink": "Voir tout sur GitHub"
   },
   "cursor": {
     "home": "retour à l'accueil",
@@ -275,10 +308,10 @@
       },
       "bts": {
         "date": "Dès la signature",
-        "role": "Formation en informatique en alternance",
-        "place": "Niveau Bac+2 / Bac+3 · démarrage à la signature du contrat",
+        "role": "Alternance avec ISCOD (100 % en ligne)",
+        "place": "Bac+2 Technicien systèmes, réseaux et sécurité ou Bac+3 Bachelor Développeur web & IA, selon le poste · 24 mois",
         "points": [
-          "Au programme : développement (PHP, Python, Java, SQL), réseau et systèmes (TCP/IP, DNS, DHCP, VPN, Linux), support et cybersécurité"
+          "Rythme : 4 jours en entreprise, 1 jour de formation en ligne"
         ]
       },
       "mco": {
@@ -339,11 +372,170 @@
     "copied": "Copié !",
     "stickers": [
       "dispo !",
-      "Bac+2 / Bac+3",
+      "ISCOD · 4 j / 1 j",
       "anglais C1"
     ],
     "footer": "Conçu et développé par Amir Chouchane · 2026",
     "stack": "React · GSAP · Three.js",
     "top": "Retour en haut"
+  },
+  "profiles": {
+    "reseau": {
+      "intro": {
+        "role": "Alternance · Technicien systèmes, réseaux & sécurité",
+        "status": "ISCOD · Bac+2 RNCP 36462 · 4 j / 1 j · Dispo immédiatement"
+      },
+      "about": {
+        "text": "Je m'appelle Amir. Passionné d'informatique, je me suis réorienté vers ce domaine après une première année de BTS commercial. Je prépare le titre Technicien systèmes, réseaux et sécurité avec ISCOD, en alternance : 4 jours en entreprise, 1 jour de formation en ligne. J'ai assuré le support par tickets d'une communauté de 500 utilisateurs, je prépare, monte et dépanne des postes Windows, et j'écris des scripts pour les entretenir. Ce que j'aime le plus : expliquer l'informatique à des non-techniciens, et laisser une fiche claire pour que le problème ne revienne pas.",
+        "training": {
+          "title": "Bac+2 · RNCP 36462",
+          "detail": "Technicien systèmes, réseaux et sécurité · ISCOD, 100 % en ligne",
+          "since": "24 mois · 4 j en entreprise / 1 j de formation"
+        }
+      },
+      "skills": {
+        "groups": {
+          "learning": "Au programme de mon titre"
+        },
+        "items": {
+          "office": {
+            "detail": "Outlook, Teams, OneDrive, Word, Excel : usage quotidien et aide aux utilisateurs."
+          }
+        },
+        "learning": {
+          "context": "Les 5 blocs de compétences du titre RNCP 36462",
+          "tag": "Au programme",
+          "groups": [
+            {
+              "title": "Déployer et administrer",
+              "items": [
+                "Déployer matériels, systèmes et réseau",
+                "Administrer des serveurs hétérogènes",
+                "Réseau multi-sites, comptes et droits",
+                "Automatiser la configuration par scripts"
+              ]
+            },
+            {
+              "title": "Sécuriser",
+              "items": [
+                "Sécuriser l'environnement d'exploitation",
+                "Sauvegardes et mises à jour",
+                "Chiffrement des postes nomades",
+                "Filtrage des accès · plan de reprise"
+              ]
+            },
+            {
+              "title": "Parc et support",
+              "items": [
+                "Entretenir et inventorier le parc",
+                "Support utilisateurs niveaux 1 et 2",
+                "Rapports d'intervention",
+                "Respect des contrats de maintenance"
+              ]
+            }
+          ]
+        }
+      },
+      "words": {
+        "caption": "Support, systèmes et automatisation : le terrain d'abord."
+      },
+      "parcours": {
+        "items": {
+          "bts": {
+            "date": "Dès la signature",
+            "role": "Titre Technicien systèmes, réseaux et sécurité, en alternance",
+            "place": "ISCOD (100 % en ligne) · RNCP 36462, niveau 5 (Bac+2) · 24 mois",
+            "points": [
+              "Rythme : 4 jours en entreprise, 1 jour de formation en ligne",
+              "Déployer et administrer systèmes et réseaux, sécuriser, entretenir le parc, assurer le support utilisateurs"
+            ]
+          }
+        }
+      },
+      "contact": {
+        "text": "Vous cherchez un alternant en support, systèmes et réseaux, à l’aise avec Microsoft 365 et les utilisateurs ? Écrivez-moi, je réponds rapidement.",
+        "stickers": [
+          "dispo !",
+          "Bac+2 · ISCOD",
+          "anglais C1"
+        ]
+      }
+    },
+    "dev": {
+      "intro": {
+        "role": "Alternance · Développeur web & IA",
+        "status": "ISCOD · Bac+3 RNCP 37873 · 4 j / 1 j · Dispo immédiatement"
+      },
+      "about": {
+        "text": "Je m'appelle Amir. Passionné d'informatique, je me suis réorienté vers ce domaine après une première année de BTS commercial. Je prépare l'Executive Bachelor Développeur web & IA avec ISCOD, en alternance : 4 jours en entreprise, 1 jour de formation en ligne. J'ai conçu seul un site Next.js en ligne avec son espace d'administration, ce portfolio en 3D, et un bot Python qui joue en regardant l'écran grâce à un modèle YOLO que j'ai entraîné. J'ai aussi travaillé huit mois en recette comme assistant développeur. Je développe avec l'IA au quotidien, et je tiens à comprendre chaque ligne que je livre.",
+        "training": {
+          "title": "Bac+3 · RNCP 37873",
+          "detail": "Executive Bachelor Développeur web & IA · ISCOD, 100 % en ligne",
+          "since": "24 mois · 4 j en entreprise / 1 j de formation"
+        }
+      },
+      "skills": {
+        "groups": {
+          "learning": "Au programme de mon titre"
+        },
+        "learning": {
+          "context": "Titre RNCP 37873 · Concepteur développeur d’applications",
+          "tag": "Au programme",
+          "groups": [
+            {
+              "title": "Développer une application sécurisée",
+              "items": [
+                "Interfaces utilisateur",
+                "Composants métier",
+                "Accès aux données SQL et NoSQL",
+                "Sécurité dès le code"
+              ]
+            },
+            {
+              "title": "Concevoir en couches",
+              "items": [
+                "Recueil des besoins client",
+                "Architecture logicielle multicouche",
+                "Base de données relationnelle",
+                "Dossier de conception"
+              ]
+            },
+            {
+              "title": "Tester et déployer",
+              "items": [
+                "Plans de tests",
+                "Préparer et documenter le déploiement",
+                "Mise en production (DevOps)",
+                "RGPD, accessibilité (RGAA) et veille"
+              ]
+            }
+          ]
+        }
+      },
+      "words": {
+        "caption": "Développement et IA, avec un pied dans le support."
+      },
+      "parcours": {
+        "items": {
+          "bts": {
+            "date": "Dès la signature",
+            "role": "Executive Bachelor Développeur web & IA, en alternance",
+            "place": "ISCOD (100 % en ligne) · titre RNCP 37873, niveau 6 (Bac+3) · 24 mois",
+            "points": [
+              "Rythme : 4 jours en entreprise, 1 jour de formation en ligne",
+              "Concevoir, développer, tester et déployer des applications sécurisées"
+            ]
+          }
+        }
+      },
+      "contact": {
+        "text": "Vous cherchez un alternant développeur, à l’aise avec React, Python et les outils d’IA ? Écrivez-moi, je réponds rapidement.",
+        "stickers": [
+          "dispo !",
+          "Bac+3 · Dev & IA",
+          "anglais C1"
+        ]
+      }
+    }
   }
 }

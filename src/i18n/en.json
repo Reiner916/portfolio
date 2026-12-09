@@ -21,20 +21,20 @@
     "hello": "Hi, I'm",
     "name": "Amir Chouchane",
     "role": "IT work-study · Support, networking & web development",
-    "status": "Work-study programme, 2 to 3 years after A-levels · Available now",
+    "status": "Work-study with ISCOD, 4 / 1 days · Available now",
     "hintDown": "Scroll down to enter the screen",
     "hintUp": "Or scroll up to see the whole desk"
   },
   "about": {
     "eyebrow": "About",
     "title": "Welcome to the other side of the screen.",
-    "text": "My name is Amir. Passionate about IT, I switched to this field after a first year of a business degree. I'm now looking for a company to host my IT work-study, in support, networking or web development: the programme starts as soon as the contract is signed. In my free time, I build websites with Next.js and React, and I write scripts to automate repetitive tasks. I enjoy field work just as much: upgrading, installing, configuring and troubleshooting workstations. And above all, helping others, whether they are users or people close to me.",
+    "text": "My name is Amir. Passionate about IT, I switched to this field after a first year of a business degree. I'm now looking for a company to host my work-study with ISCOD, 4 days at the company and 1 day of online classes: in support and networking (2-year degree) or in development (3-year degree), depending on the role. In my free time, I build websites with React and Next.js, write scripts to maintain Windows workstations, and built a Python bot that plays by watching the screen. I enjoy field work just as much: upgrading, installing, configuring and troubleshooting workstations. And above all, helping others, whether they are users or people close to me.",
     "status": "Available for a work-study position",
     "training": {
       "label": "Education",
-      "title": "Bac+2 / Bac+3",
-      "detail": "IT work-study programme",
-      "since": "Starts when the contract is signed"
+      "title": "ISCOD · Bac+2 or Bac+3",
+      "detail": "Systems, networks & security technician (2 years) or Web & AI developer Bachelor (3 years), depending on the role",
+      "since": "4 days at work / 1 day online · starts upon signing"
     },
     "mobility": {
       "label": "Location",
@@ -56,7 +56,7 @@
     "groups": {
       "support": "Support & hardware",
       "dev": "Development",
-      "learning": "Basics, deepened during training"
+      "learning": "Basics already covered, deepened during training"
     },
     "levels": [
       "Discovery",
@@ -67,7 +67,7 @@
     ],
     "project": "project",
     "projects": "projects",
-    "learningTag": "In progress",
+    "learningTag": "Basics",
     "items": {
       "windows": {
         "name": "Windows workstations",
@@ -98,49 +98,69 @@
         "detail": "The fundamentals of web integration and interactivity."
       },
       "scripts": {
-        "name": "Automation scripts",
-        "detail": "Automating repetitive everyday tasks."
+        "name": "Batch & PowerShell scripts",
+        "detail": "Workstation maintenance: NVIDIA driver updates, cleanup, restore points."
       },
       "sql": {
         "name": "SQL & databases",
         "detail": "Simple queries and database structure."
+      },
+      "m365admin": {
+        "name": "M365 & SharePoint admin",
+        "detail": "Accounts, licences, SharePoint sites and permissions: basics studied, to practise on the job."
+      },
+      "docs": {
+        "name": "Documentation & tutorials",
+        "detail": "Incident notes and step-by-step guides written for non-technical people."
+      },
+      "python": {
+        "name": "Python",
+        "detail": "A complete bot: computer vision, decision logic, Windows automation."
+      },
+      "vision": {
+        "name": "Computer vision",
+        "detail": "YOLO11 detector trained on my own screenshots, exported to ONNX, with OpenCV."
+      },
+      "git": {
+        "name": "Git & GitHub",
+        "detail": "Version control for all my projects, continuous deployment on Vercel."
+      },
+      "aiDev": {
+        "name": "AI-assisted development",
+        "detail": "Claude Code every day: I drive, review and understand the code it produces."
       }
     },
     "learning": {
-      "context": "Networking, development and support",
-      "tag": "In progress",
+      "context": "Covered in class and self-taught",
+      "tag": "Basics",
       "groups": [
         {
           "title": "Development",
           "items": [
-            "PHP",
-            "Python",
-            "Java (object-oriented programming)",
-            "SQL and databases",
+            "PHP (GET / POST forms)",
+            "SQL and data modelling",
             "HTML / CSS · JavaScript",
-            "Algorithms"
+            "Python"
           ]
         },
         {
           "title": "Networking and systems",
           "items": [
-            "TCP/IP, IP addressing and subnetting",
-            "DNS · DHCP",
-            "VPN",
-            "Wi-Fi · IP telephony",
-            "Linux",
-            "Monitoring and troubleshooting a network infrastructure"
+            "TCP/IP, IP addressing and subnets",
+            "Static and dynamic routing (OSPF)",
+            "VLAN · Cisco Packet Tracer",
+            "Windows Server · Linux",
+            "Virtualisation"
           ]
         },
         {
           "title": "Support, services and security",
           "items": [
-            "IT asset management",
-            "Incident and request management (tickets)",
-            "Cybersecurity: availability, integrity, confidentiality",
+            "Asset and ticket management (GLPI)",
+            "ITIL 4 good practices",
+            "Data backup and restore",
             "Data protection (GDPR)",
-            "Securing workstations and accounts",
-            "Managed IT services · project work"
+            "Securing workstations and accounts"
           ]
         }
       ]
@@ -165,13 +185,14 @@
           "SEO: sitemap and generated share preview images"
         ]
       },
-      "cleaner": {
-        "title": "Everyday task automation",
-        "summary": "I write scripts to automate repetitive everyday tasks. Example: this Batch script that clears Windows temporary files in a double-click, asking for confirmation before deleting anything.",
+      "toolbox": {
+        "title": "Windows maintenance toolbox",
+        "summary": "My scripts to maintain a workstation in a double-click. The most complete one updates the NVIDIA driver: it compares the installed version with the latest release, downloads it, checks the digital signature before a silent install, then cleans up the system.",
         "points": [
-          "Cleans 3 locations: %TEMP%, Windows\\Temp and Prefetch",
-          "Confirmation before deleting, runs with a double-click",
-          "And other scripts of the same kind for repetitive tasks"
+          "Queries NVIDIA's official service and only installs when a newer version exists",
+          "Checks NVIDIA's digital signature: the install is cancelled if it isn't valid",
+          "Automatic elevation to admin, silent install, 8-step cleanup",
+          "Companion scripts: restore point before any intervention, re-enabling Windows protections (VBS, memory integrity)"
         ]
       },
       "bot7ds": {
@@ -193,6 +214,16 @@
           "Closes rewards… and starts again"
         ],
         "hud": "detection 0.1 s"
+      },
+      "portfolio": {
+        "title": "This portfolio",
+        "summary": "Designed and built from scratch: a 3D intro where you dive into the screen of a desk modelled in code, scroll animations, two languages, and one version per target role (/dev and /reseau) from a single codebase.",
+        "points": [
+          "3D intro modelled in code with React Three Fiber",
+          "Scroll animations (GSAP, Lenis) and an automatic light mode on modest devices",
+          "Built with Claude Code: I drive, review and adjust",
+          "Continuous deployment on Vercel on every push"
+        ]
       }
     },
     "mock": {
@@ -207,7 +238,9 @@
     },
     "shot": "Website screenshot",
     "night": "Dark mode",
-    "day": "Light mode"
+    "day": "Light mode",
+    "more": "And more: scripts, test sites, personal tools… Not everything is here.",
+    "moreLink": "See everything on GitHub"
   },
   "cursor": {
     "home": "back to top",
@@ -275,10 +308,10 @@
       },
       "bts": {
         "date": "Upon signing",
-        "role": "IT work-study programme",
-        "place": "Bac+2 / Bac+3 level · starts when the contract is signed",
+        "role": "Work-study with ISCOD (100% online)",
+        "place": "Systems, networks & security technician (2 years) or Web & AI developer Bachelor (3 years), depending on the role · 24 months",
         "points": [
-          "Curriculum: development (PHP, Python, Java, SQL), networking and systems (TCP/IP, DNS, DHCP, VPN, Linux), support and cybersecurity"
+          "Schedule: 4 days at the company, 1 day of online classes"
         ]
       },
       "mco": {
@@ -339,11 +372,170 @@
     "copied": "Copied!",
     "stickers": [
       "available!",
-      "Bac+2 / Bac+3",
+      "ISCOD · 4 / 1 days",
       "English C1"
     ],
     "footer": "Designed and built by Amir Chouchane · 2026",
     "stack": "React · GSAP · Three.js",
     "top": "Back to top"
+  },
+  "profiles": {
+    "reseau": {
+      "intro": {
+        "role": "Work-study · Systems, networks & security technician",
+        "status": "ISCOD · 2-year RNCP 36462 · 4 / 1 days · Available now"
+      },
+      "about": {
+        "text": "My name is Amir. Passionate about IT, I switched to this field after a first year of a business degree. I'm preparing the Systems, networks & security technician degree with ISCOD as a work-study: 4 days at the company, 1 day of online classes. I handled ticket-based support for a community of 500 users, I prepare, build and troubleshoot Windows workstations, and I write scripts to maintain them. What I enjoy most: explaining IT to non-technical people, and leaving a clear guide so the problem doesn't come back.",
+        "training": {
+          "title": "Bac+2 · RNCP 36462",
+          "detail": "Systems, networks & security technician · ISCOD, 100% online",
+          "since": "24 months · 4 days at work / 1 day of classes"
+        }
+      },
+      "skills": {
+        "groups": {
+          "learning": "On my degree programme"
+        },
+        "items": {
+          "office": {
+            "detail": "Outlook, Teams, OneDrive, Word, Excel: daily use and helping users."
+          }
+        },
+        "learning": {
+          "context": "The 5 skill blocks of the RNCP 36462 degree",
+          "tag": "On the programme",
+          "groups": [
+            {
+              "title": "Deploy and administer",
+              "items": [
+                "Deploy hardware, systems and network",
+                "Administer mixed servers",
+                "Multi-site network, accounts and permissions",
+                "Automate configuration with scripts"
+              ]
+            },
+            {
+              "title": "Secure",
+              "items": [
+                "Secure the operating environment",
+                "Backups and updates",
+                "Encryption of mobile devices",
+                "Access filtering · recovery plan"
+              ]
+            },
+            {
+              "title": "Assets and support",
+              "items": [
+                "Maintain and inventory IT assets",
+                "Level 1 and 2 user support",
+                "Intervention reports",
+                "Maintenance contract compliance"
+              ]
+            }
+          ]
+        }
+      },
+      "words": {
+        "caption": "Support, systems and automation: hands-on first."
+      },
+      "parcours": {
+        "items": {
+          "bts": {
+            "date": "Upon signing",
+            "role": "Systems, networks & security technician degree, work-study",
+            "place": "ISCOD (100% online) · RNCP 36462, level 5 (2-year degree) · 24 months",
+            "points": [
+              "Schedule: 4 days at the company, 1 day of online classes",
+              "Deploy and administer systems and networks, secure them, maintain IT assets, support users"
+            ]
+          }
+        }
+      },
+      "contact": {
+        "text": "Looking for a work-study student in support, systems and networking, comfortable with Microsoft 365 and users? Drop me a line, I reply quickly.",
+        "stickers": [
+          "available!",
+          "Bac+2 · ISCOD",
+          "English C1"
+        ]
+      }
+    },
+    "dev": {
+      "intro": {
+        "role": "Work-study · Web & AI developer",
+        "status": "ISCOD · 3-year RNCP 37873 · 4 / 1 days · Available now"
+      },
+      "about": {
+        "text": "My name is Amir. Passionate about IT, I switched to this field after a first year of a business degree. I'm preparing the Web & AI developer Executive Bachelor with ISCOD as a work-study: 4 days at the company, 1 day of online classes. I built on my own a live Next.js website with its admin area, this 3D portfolio, and a Python bot that plays by watching the screen with a YOLO model I trained. I also spent eight months in QA as a developer assistant. I code with AI every day, and I make a point of understanding every line I ship.",
+        "training": {
+          "title": "Bac+3 · RNCP 37873",
+          "detail": "Web & AI developer Executive Bachelor · ISCOD, 100% online",
+          "since": "24 months · 4 days at work / 1 day of classes"
+        }
+      },
+      "skills": {
+        "groups": {
+          "learning": "On my degree programme"
+        },
+        "learning": {
+          "context": "RNCP 37873 · Application designer and developer",
+          "tag": "On the programme",
+          "groups": [
+            {
+              "title": "Build a secure application",
+              "items": [
+                "User interfaces",
+                "Business components",
+                "SQL and NoSQL data access",
+                "Security from the code up"
+              ]
+            },
+            {
+              "title": "Design in layers",
+              "items": [
+                "Gathering client needs",
+                "Multi-layer software architecture",
+                "Relational database",
+                "Design documentation"
+              ]
+            },
+            {
+              "title": "Test and deploy",
+              "items": [
+                "Test plans",
+                "Prepare and document deployment",
+                "Going live (DevOps)",
+                "GDPR, accessibility and tech watch"
+              ]
+            }
+          ]
+        }
+      },
+      "words": {
+        "caption": "Development and AI, with one foot in support."
+      },
+      "parcours": {
+        "items": {
+          "bts": {
+            "date": "Upon signing",
+            "role": "Web & AI developer Executive Bachelor, work-study",
+            "place": "ISCOD (100% online) · RNCP 37873, level 6 (3-year degree) · 24 months",
+            "points": [
+              "Schedule: 4 days at the company, 1 day of online classes",
+              "Design, build, test and deploy secure applications"
+            ]
+          }
+        }
+      },
+      "contact": {
+        "text": "Looking for a work-study developer, comfortable with React, Python and AI tools? Drop me a line, I reply quickly.",
+        "stickers": [
+          "available!",
+          "Bac+3 · Dev & AI",
+          "English C1"
+        ]
+      }
+    }
   }
 }

@@ -11,7 +11,10 @@
 </p>
 
 > 👋 Le portfolio d'**Amir Chouchane**, étudiant en informatique.
-> Je cherche une **alternance en support, réseau et développement web** (niveau Bac+2 / Bac+3), disponible immédiatement.
+> Je cherche une **alternance avec ISCOD** (4 jours en entreprise, 1 jour de formation en ligne), disponible immédiatement :
+> **Bac+2 Technicien systèmes, réseaux et sécurité** ou **Bac+3 Développeur web & IA**, selon le poste.
+>
+> Trois versions du site : [neutre](https://amir-chouchane.vercel.app) · [réseau](https://amir-chouchane.vercel.app/reseau) · [dev](https://amir-chouchane.vercel.app/dev)
 
 <p align="center"><b>🌐 <a href="https://amir-chouchane.vercel.app">amir-chouchane.vercel.app</a></b></p>
 
@@ -30,7 +33,7 @@
 | | Projet | Technos |
 | :---: | --- | --- |
 | 🔎 | [Annuaire de codes de parrainage](https://github.com/Reiner916/codes-parrainage) | Next.js, React, TypeScript |
-| 🧹 | Script de nettoyage des fichiers temporaires | Batch, Windows |
+| 🧰 | Boîte à outils de maintenance Windows (mise à jour du pilote NVIDIA, nettoyage, point de restauration) | PowerShell, Batch, Windows |
 | 🤖 | [Bot de jeu par vision par ordinateur](https://github.com/Reiner916/7ds-grand-cross-story-bot) | Python, YOLO, ONNX, OpenCV |
 
 ## 🚀 Lancer le projet

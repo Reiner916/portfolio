@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../i18n/I18nProvider'
-import { botSteps, cleanerTerminal } from '../../data/projects'
+import { botSteps, toolboxTerminal } from '../../data/projects'
 import { prefersReducedMotion } from '../../lib/motion'
 
 // Maquettes animées affichées tant qu'il n'y a pas de vraie capture du projet.
@@ -170,7 +170,7 @@ const TONE = { prompt: 'text-fg', command: 'text-fg/70', success: 'text-accent' 
 
 export function TerminalMock() {
   const [ref, inView] = useInView<HTMLDivElement>()
-  const { file, lines } = cleanerTerminal
+  const { file, lines } = toolboxTerminal
   const tick = useTicker(inView, 900)
   const step = prefersReducedMotion ? lines.length : tick % (lines.length + 3)
   const progress = Math.min(step, lines.length) / lines.length
