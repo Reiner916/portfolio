@@ -27,6 +27,7 @@ const allProjects: Record<string, Omit<Project, 'key' | 'featured'>> = {
   toolbox: {
     stack: ['PowerShell', 'Batch (.bat)', 'Windows', 'API NVIDIA'],
     visual: 'terminal',
+    github: 'https://github.com/Reiner916/windows-maintenance-toolbox',
   },
   bot7ds: {
     stack: ['Python', 'YOLO11 · ONNX', 'OpenCV', 'API Win32'],
