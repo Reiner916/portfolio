@@ -15,7 +15,24 @@ const LAYOUTS: Record<number, { left: number[]; top: number[]; rotation: number[
 }
 const MOBILE_ROTATIONS = [-6, 4, -8, 5, -3]
 
-export function CardFan({ items }: { items: { key: string; node: ReactNode }[] }) {
+type FanItem = { key: string; node: ReactNode }
+
+// Au-delà de 5 cartes, l'éventail est découpé en rangées équilibrées (6 → 3+3, 7 → 4+3, 8 → 4+4)
+export function CardFan({ items }: { items: FanItem[] }) {
+  if (items.length <= 5) return <FanRow items={items} />
+  const rows = Math.ceil(items.length / 5)
+  const size = Math.ceil(items.length / rows)
+  const chunks = Array.from({ length: rows }, (_, r) => items.slice(r * size, (r + 1) * size))
+  return (
+    <div className="flex flex-col gap-4">
+      {chunks.map((chunk) => (
+        <FanRow key={chunk[0].key} items={chunk} />
+      ))}
+    </div>
+  )
+}
+
+function FanRow({ items }: { items: FanItem[] }) {
   const wrapperRef = useRef<HTMLDivElement>(null)
   const layout = LAYOUTS[items.length] ?? LAYOUTS[5]
 
